@@ -1,6 +1,6 @@
 # Welcome to the NES_GalaxyPatrol wiki!
 
-This wiki exists to serve as an explanation/documentation of the source code in the master branch.
+This wiki exists to serve as an explanation/documentation of the source code in the master branch. I hope to use this project to learn and teach 6502 assembly and NES programming, which is why I am writing these wiki pages.
 
 ## About the Program
 
